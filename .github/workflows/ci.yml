@@ -46,6 +46,7 @@ jobs:
               --remote_cache=unix:///clientd/bb_clientd/grpc \
               --remote_instance_name=frontend.buildbarn \
               --repository_cache=/clientd/bazel-repo-cache \
+              --remote_default_exec_properties=container-image="${BOMBORA_ACTION_IMAGE:?}" \
               //...
           }
           run_coverage || {
