@@ -5,8 +5,10 @@
 #
 #   build --jobs=8
 
-# Point the remote configuration at another executor:
+# Point the remote configuration at an executor, and name the action image
+# its workers advertise. The workers match container-image exactly:
 #
 #   build:remote --remote_executor=grpc://localhost:8980
 #   build:remote --remote_cache=grpc://localhost:8980
 #   build:remote --bes_backend=
+#   build:remote --remote_default_exec_properties=container-image=docker://registry.example/image@sha256:...
