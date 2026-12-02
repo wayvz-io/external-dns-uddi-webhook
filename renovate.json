@@ -55,6 +55,19 @@
       "enabled": false
     },
     {
+      "description": "k8s.io/kube-openapi has no tags, so Renovate proposes its newest commit as a digest update. The Kubernetes modules pin the commit they were built against: the 7c5f465 digest moved kube-openapi to structured-merge-diff/v7 while k8s.io/apimachinery v0.37.2 still uses v6, and `go build` failed (PR #86). It moves when apimachinery and client-go move.",
+      "matchManagers": [
+        "gomod"
+      ],
+      "matchPackageNames": [
+        "k8s.io/kube-openapi"
+      ],
+      "matchUpdateTypes": [
+        "digest"
+      ],
+      "enabled": false
+    },
+    {
       "description": "Digest/pin updates carry no semver risk (same tag, just a resolved hash), so automerge them alongside the existing :automergeMinor coverage of minor/patch.",
       "matchUpdateTypes": [
         "digest",
