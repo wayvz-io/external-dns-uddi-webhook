@@ -1,6 +1,8 @@
-# Remote execution platform for the Wayvz Buildbarn cluster.
-# Bazel sends the rules_go SDK to an Ubuntu worker as an external repository.
-# The properties must match the scheduler's x86 queue exactly.
+# Remote execution platform for the office Bombora site.
+# Bazel sends the rules_go SDK to the worker as an external repository.
+# The workers run Bombora's action image and match these properties verbatim,
+# so the image digest must be one a worker advertises. Keep it the same as
+# the container-image default in //.bazelrc.
 platform(
     name = "remote_platform",
     constraint_values = [
@@ -10,7 +12,7 @@ platform(
     exec_properties = {
         "OSFamily": "linux",
         "cpu": "x86_64",
-        "container-image": "docker://ghcr.io/catthehacker/ubuntu:act-22.04",
+        "container-image": "docker://ghcr.io/wayvz-io/bombora-action-env@sha256:c848fb07444d23af4a165268cfc9520e8f82ac1a44285aa5b766ab5c5b9e1329",
     },
     visibility = ["//visibility:public"],
 )
