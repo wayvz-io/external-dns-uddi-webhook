@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.4.1 (2026-12-05)
+
+## What's Changed
+* ci(rbe): take the worker image from BOMBORA_ACTION_IMAGE by @wayvz-developer-agent-rory[bot] in https://github.com/wayvz-io/external-dns-uddi-webhook/pull/94
+* chore(deps): update softprops/action-gh-release action to v3.0.5 by @wayvzrenovate[bot] in https://github.com/wayvz-io/external-dns-uddi-webhook/pull/96
+* chore(deps): update all non-major dependencies to v0.29.3 by @wayvzrenovate[bot] in https://github.com/wayvz-io/external-dns-uddi-webhook/pull/97
+* chore(deps): update module github.com/miekg/dns to v1.1.74 by @wayvzrenovate[bot] in https://github.com/wayvz-io/external-dns-uddi-webhook/pull/98
+
+
+**Full Changelog**: https://github.com/wayvz-io/external-dns-uddi-webhook/compare/v0.4.0...v0.4.1
+
 ## 0.4.0 (2026-12-02)
 
 ## What's Changed
