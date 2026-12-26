@@ -1,5 +1,43 @@
 # Changelog
 
+## 0.4.1 (2026-12-26)
+
+## What's Changed
+* ci(rbe): take the worker image from BOMBORA_ACTION_IMAGE by @wayvz-developer-agent-rory[bot] in https://github.com/wayvz-io/external-dns-uddi-webhook/pull/94
+* chore(deps): update softprops/action-gh-release action to v3.0.5 by @wayvzrenovate[bot] in https://github.com/wayvz-io/external-dns-uddi-webhook/pull/96
+* chore(deps): update all non-major dependencies to v0.29.3 by @wayvzrenovate[bot] in https://github.com/wayvz-io/external-dns-uddi-webhook/pull/97
+* chore(deps): update module github.com/miekg/dns to v1.1.74 by @wayvzrenovate[bot] in https://github.com/wayvz-io/external-dns-uddi-webhook/pull/98
+* chore(deps): update module golang.org/x/sys to v0.51.0 by @wayvzrenovate[bot] in https://github.com/wayvz-io/external-dns-uddi-webhook/pull/100
+* chore(deps): update module github.com/go-openapi/jsonpointer to v1.0.4 by @wayvzrenovate[bot] in https://github.com/wayvz-io/external-dns-uddi-webhook/pull/101
+* chore(deps): update module github.com/google/gnostic-models to v0.7.2 by @wayvzrenovate[bot] in https://github.com/wayvz-io/external-dns-uddi-webhook/pull/102
+* chore(deps): update googleapis/release-please-action action to v5.0.1 by @wayvzrenovate[bot] in https://github.com/wayvz-io/external-dns-uddi-webhook/pull/103
+* chore(deps): update module golang.org/x/net to v0.64.0 [security] by @wayvzrenovate[bot] in https://github.com/wayvz-io/external-dns-uddi-webhook/pull/104
+* chore(deps): update module k8s.io/apimachinery to v0.37.4 by @wayvzrenovate[bot] in https://github.com/wayvz-io/external-dns-uddi-webhook/pull/105
+* chore(deps): update all non-major dependencies to v0.37.4 by @wayvzrenovate[bot] in https://github.com/wayvz-io/external-dns-uddi-webhook/pull/106
+* chore(deps): update github/codeql-action action to v4.39.6 by @wayvzrenovate[bot] in https://github.com/wayvz-io/external-dns-uddi-webhook/pull/107
+* chore(deps): update k8s.io/utils digest to 0fdc4ec by @wayvzrenovate[bot] in https://github.com/wayvz-io/external-dns-uddi-webhook/pull/99
+* chore(deps): update all non-major dependencies by @wayvzrenovate[bot] in https://github.com/wayvz-io/external-dns-uddi-webhook/pull/108
+* chore(deps): update module golang.org/x/net to v0.65.0 by @wayvzrenovate[bot] in https://github.com/wayvz-io/external-dns-uddi-webhook/pull/109
+* chore(deps): update googleapis/release-please-action action to v5.0.2 by @wayvzrenovate[bot] in https://github.com/wayvz-io/external-dns-uddi-webhook/pull/110
+* chore(deps): update module github.com/go-openapi/jsonreference to v1.0.4 by @wayvzrenovate[bot] in https://github.com/wayvz-io/external-dns-uddi-webhook/pull/111
+* chore(deps): update softprops/action-gh-release action to v3.0.6 by @wayvzrenovate[bot] in https://github.com/wayvz-io/external-dns-uddi-webhook/pull/112
+* chore(deps): update all non-major dependencies to v0.30.0 by @wayvzrenovate[bot] in https://github.com/wayvz-io/external-dns-uddi-webhook/pull/113
+* chore(deps): update module github.com/go-openapi/core/json to v0.0.5 by @wayvzrenovate[bot] in https://github.com/wayvz-io/external-dns-uddi-webhook/pull/114
+* chore(deps): update all non-major dependencies by @wayvzrenovate[bot] in https://github.com/wayvz-io/external-dns-uddi-webhook/pull/115
+* chore(deps): update module github.com/go-openapi/go-yaml to v0.0.6 by @wayvzrenovate[bot] in https://github.com/wayvz-io/external-dns-uddi-webhook/pull/116
+* chore(deps): update all non-major dependencies to v0.30.1 by @wayvzrenovate[bot] in https://github.com/wayvz-io/external-dns-uddi-webhook/pull/117
+* chore(deps): update module github.com/go-openapi/go-yaml to v0.0.7 by @wayvzrenovate[bot] in https://github.com/wayvz-io/external-dns-uddi-webhook/pull/118
+* chore(deps): update all non-major dependencies to v0.38.0 by @wayvzrenovate[bot] in https://github.com/wayvz-io/external-dns-uddi-webhook/pull/119
+* chore(deps): update all non-major dependencies by @wayvzrenovate[bot] in https://github.com/wayvz-io/external-dns-uddi-webhook/pull/120
+* chore(deps): update all non-major dependencies to v0.31.0 by @wayvzrenovate[bot] in https://github.com/wayvz-io/external-dns-uddi-webhook/pull/121
+* chore(deps): update softprops/action-gh-release action to v3.1.0 by @wayvzrenovate[bot] in https://github.com/wayvz-io/external-dns-uddi-webhook/pull/122
+* chore(deps): update module github.com/go-openapi/go-yaml to v0.0.8 by @wayvzrenovate[bot] in https://github.com/wayvz-io/external-dns-uddi-webhook/pull/123
+* chore(deps): update module github.com/pandatix/go-abnf to v0.6.0 by @wayvzrenovate[bot] in https://github.com/wayvz-io/external-dns-uddi-webhook/pull/124
+* chore(deps): update module github.com/prometheus/common to v0.75.0 by @wayvzrenovate[bot] in https://github.com/wayvz-io/external-dns-uddi-webhook/pull/125
+
+
+**Full Changelog**: https://github.com/wayvz-io/external-dns-uddi-webhook/compare/v0.4.0...v0.4.1
+
 ## 0.4.0 (2026-12-02)
 
 ## What's Changed
